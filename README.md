@@ -1,4 +1,4 @@
-<img width="672" height="985" alt="{F270B19C-2963-4D9B-BBE6-8D769E48F06A}" src="https://github.com/user-attachments/assets/64981788-86e6-4255-a878-e4b47b7a1aaa" />
+<img width="1920" height="1019" alt="{E4E294DF-4BDC-4E31-ADD5-6FF827BEEDD8}" src="https://github.com/user-attachments/assets/eba32d3f-0cd7-405e-9c0b-cf930f5c2719" />
 
 # Daily Reminder
 
