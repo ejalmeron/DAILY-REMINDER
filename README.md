@@ -1,4 +1,5 @@
 <img width="672" height="985" alt="{F270B19C-2963-4D9B-BBE6-8D769E48F06A}" src="https://github.com/user-attachments/assets/64981788-86e6-4255-a878-e4b47b7a1aaa" />
+
 # Daily Reminder
 
 A floating desktop widget for Windows that looks like a printed timetable. It wakes your laptop from sleep before your first task, rings your alarms, opens your online class links, and reminds you to drink water.
