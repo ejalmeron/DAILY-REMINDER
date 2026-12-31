@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build output
+build/
+dist/
+*.spec
+MorningRoutine.exe
+
+# Editor
+.vscode/
+
+# Personal data created when the app runs - never upload these
+routine.json
+state.json
+ui.json
+installed.txt
+wake.log
+error.log
+cache/
+sounds/

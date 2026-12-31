@@ -1,36 +1,58 @@
-# Morning Routine Widget
+# Daily Reminder
 
-Waking up, working out, eating, joining class, drinking water: this puts the whole day on your desktop and nudges you through it.
+A floating desktop widget for Windows that looks like a printed timetable. It wakes your laptop from sleep before your first task, rings your alarms, opens your online class links, and reminds you to drink water.
 
-It's a small widget that looks like a printed timetable, and it runs from a single Python file.
+Everything lives in one file: `routine_widget.py`.
 
-## What it does
-- Wakes your laptop from sleep before your first task, then rings the alarm
-- Opens your online class links in Brave at the right time
-- Warns you 10 minutes before each alarm
-- Reminds you to drink water, and the button only appears when it's time
-- Shows your whole week, scrolls to today, and marks the next task
-- Lets you use your own photo as the header, or keep the text title
-- Has a Settings window, a Paper theme and a Teal theme, and can be resized
+## Features
+- Weekly schedule by day, scrolls to today, and marks your next task
+- Wakes the laptop from sleep before each day's first task (uses Windows Task Scheduler)
+- Alarms with your own sounds (mp3 or wav), plus a heads-up popup 10 minutes before
+- Opens online class links in Brave automatically (falls back to your default browser)
+- Water tracker with reminders; the button only appears when it's time to drink
+- Header can be text or your own photo
+- Resizable, with Paper and Teal themes
+- Settings window for tasks, times, links, sounds and water goals
 
-## Get started
-You need Windows 10 or 11 and Python 3.8+. Nothing else to install.
+## Requirements
+- Windows 10 or 11
+- [Python 3.8 or newer](https://www.python.org/downloads/). During install, tick **Add python.exe to PATH**. No other packages are needed.
 
-1. Download `routine_widget.py` into a folder you'll keep.
-2. Run `python routine_widget.py`.
-3. Right-click the widget and choose Settings to enter your own schedule and class links.
+## Setup
+1. Download `routine_widget.py` (open it here, then click the download icon) and put it in a folder you'll keep, for example `Documents\DailyReminder`. Don't move it afterwards.
+2. Open that folder, click the address bar, type `powershell` and press Enter.
+3. Run:
+   ```
+   python routine_widget.py
+   ```
+4. The first run sets everything up: it creates your `routine.json`, schedules the wake-up, adds Desktop and Start-menu icons, and starts the widget at sign-in.
+5. Right-click the widget and choose **Settings** to enter your own tasks, times and class links.
 
-The first run does the rest. It schedules the wake-up, adds Desktop and Start-menu icons, and starts the widget when you sign in.
+After the first run, open it with the **Morning Routine** icon on your Desktop.
 
-## Handy options
+## Using it
+Right-click the widget for everything: Settings, Size, Theme, Show whole week or today only, Center on screen, test alarm, and more. Drag the corner handle to resize.
+
+In Settings you can:
+- Add tasks with times, days, messages and class links (a time range like `08:00-10:00` is allowed)
+- Choose an alarm sound from your `sounds` folder
+- Use your own photo as the header, or keep text only
+- Change the water reminder interval and daily goal
+
+## Command-line options
 | Command | What it does |
 |---|---|
-| `--test-wake` | 3-minute check that your laptop wakes from sleep |
-| `--build` | Makes a standalone `.exe` (needs [uv](https://docs.astral.sh/uv/)) |
-| `--uninstall` | Removes the wake-up task and icons |
+| `python routine_widget.py --test-wake` | 3-minute check that your laptop wakes from sleep |
+| `python routine_widget.py --build` | Makes a standalone `MorningRoutine.exe` (needs [uv](https://docs.astral.sh/uv/)) |
+| `python routine_widget.py --uninstall` | Removes the wake-up task and icons |
 
 ## Good to know
-Waking from sleep depends on the laptop. Some won't wake on a timer when on battery or with the lid closed, so run the wake test first.
+- Waking from sleep depends on your laptop. Some models won't wake on a timer when on battery or with the lid closed. Run `--test-wake` first and plug in the charger for the best results.
+- After waking, Windows shows the lock screen. The alarm still sounds, and your popups and class tab are there once you sign in.
+- Your schedule and settings are saved next to the app in `routine.json` and never leave your computer.
+
+## Uninstall
+Run `python routine_widget.py --uninstall`, then delete the folder.
 
 ## License
 MIT
