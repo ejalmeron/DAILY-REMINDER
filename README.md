@@ -15,6 +15,10 @@ Everything lives in one file: `routine_widget.py`.
 - Header can be text or your own photo
 - Resizable, with Paper and Teal themes
 - Settings window for tasks, times, links, sounds and water goals
+  <img width="647" height="1016" alt="{95C0D457-8B6E-49B2-BBFB-4F3C50C3EC55}" src="https://github.com/user-attachments/assets/a2bff157-98e2-4fab-b321-3034f5990ad7" />
+  <img width="1117" height="905" alt="{6D6EDB4E-41AE-4F8A-ACD8-BF479660D131}" src="https://github.com/user-attachments/assets/defbbc23-d292-4d0f-ba38-ee4cd42fd5f0" />
+
+
 
 ## Requirements
 - Windows 10 or 11
